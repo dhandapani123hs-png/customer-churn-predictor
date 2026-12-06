@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs & artifacts (keep folder placeholders)
+outputs/predictions/*.csv
+outputs/charts/*.png
+outputs/reports/*.txt
+outputs/reports/*.pdf
+models/*.pkl
+!models/.gitkeep
+!outputs/predictions/.gitkeep
+!outputs/charts/.gitkeep
+!outputs/reports/.gitkeep
+!screenshots/.gitkeep
+
+# Streamlit secrets
+.streamlit/secrets.toml
